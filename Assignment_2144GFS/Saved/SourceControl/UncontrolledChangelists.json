@@ -5,7 +5,17 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
-				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/StarterContent/Architecture/Floor_400x400.uasset"
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/StarterContent/Architecture/Floor_400x400.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/Characters/Mannequins/Animations/ABP_Manny.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/ThirdPerson/Input/IMC_Default.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/ThirdPerson/Blueprints/BP_ThirdPersonCharacter.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/Characters/Mannequins/Animations/Quinn/MF_Walk_Fwd_Montage.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/Characters/Mannequins/Animations/ABP_QuinnCustom.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/Characters/Mannequins/Animations/Quinn/BS_MF_Unarmed_WalkRun.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/ThirdPerson/Input/Actions/IA_Slide.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/Characters/Mannequins/Animations/Quinn/MF_Slide.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/NewLevelSequence.uasset",
+				"C:/Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Content/__ExternalActors__/ThirdPerson/Maps/ThirdPersonMap/1/M8/9ADYPHO492IQEAPVKXKOAH.uasset"
 			]
 		}
 	]
