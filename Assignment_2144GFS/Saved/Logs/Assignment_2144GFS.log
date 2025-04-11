@@ -6349,3 +6349,408 @@ Reference List:
 [2025.04.11-04.24.13:783][360]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2025.04.11-04.24.13:784][360]LogContentValidation: Display: Validating asset /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap
 [2025.04.11-04.24.13:784][360]AssetCheck: /Game/ThirdPerson/Maps/ThirdPersonMap Validating asset
+[2025.04.11-04.24.47:070][738]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2025.04.11-04.24.47:072][738]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPerson/Maps/ThirdPersonMap' took 0.017
+[2025.04.11-04.24.47:072][738]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter] ([2] browsable assets)...
+[2025.04.11-04.24.47:072][738]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter]
+[2025.04.11-04.24.47:082][738]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_Auto5
+[2025.04.11-04.24.47:082][738]LogSavePackage: Moving '../../../../../Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Saved/BP_ThirdPersonCharacter_Auto5B1179D124C9E045301565CAC70C7E671.tmp' to '../../../../../Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Saved/Autosaves/Game/ThirdPerson/Blueprints/BP_ThirdPersonCharacter_Auto5.uasset'
+[2025.04.11-04.24.47:083][738]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/NewLevelSequence] ([1] browsable assets)...
+[2025.04.11-04.24.47:083][738]OBJ SavePackage: Finished generating thumbnails for package [/Game/NewLevelSequence]
+[2025.04.11-04.24.47:095][738]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/NewLevelSequence_Auto5
+[2025.04.11-04.24.47:095][738]LogSavePackage: Moving '../../../../../Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Saved/NewLevelSequence_Auto52F87797C460AF3870375419113512E2C.tmp' to '../../../../../Users/s5381149/Documents/GitHub/2144GFS_AssignmentProject/Assignment_2144GFS/Saved/Autosaves/Game/NewLevelSequence_Auto5.uasset'
+[2025.04.11-04.24.47:096][738]LogFileHelpers: Auto-saving content packages took 0.024
+[2025.04.11-04.26.05:274][267]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.11-04.26.05:282][267]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.11-04.26.05:282][267]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.04.11-04.26.05:284][267]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 1.767 ms (total: 40.982 ms)
+[2025.04.11-04.26.05:285][267]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.11-04.26.05:320][267]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.26.05:323][267]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003066s)
+[2025.04.11-04.26.05:323][267]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.003133s)
+[2025.04.11-04.26.05:332][267]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2025.04.11-04.26.05:334][267]LogWorldMetrics: [UWorldMetricsSubsystem::Initialize]
+[2025.04.11-04.26.05:335][267]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.11-04.26.05:335][267]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.11-04.26.05:335][267]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.11-04.26.05:335][267]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.11-04.26.05:336][267]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new container.
+[2025.04.11-04.26.05:336][267]LogWorldPartition: Display: WorldPartition initialize took 1.216 ms (total: 2.85 sec)
+[2025.04.11-04.26.05:336][267]LogPlayLevel: PIE: World Init took: (0.002253s)
+[2025.04.11-04.26.05:347][267]LogAudio: Display: Creating Audio Device:                 Id: 26, Scope: Unique, Realtime: True
+[2025.04.11-04.26.05:347][267]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.11-04.26.05:347][267]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.11-04.26.05:347][267]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.11-04.26.05:347][267]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.11-04.26.05:347][267]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.11-04.26.05:347][267]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.11-04.26.05:347][267]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.11-04.26.05:347][267]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.11-04.26.05:347][267]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.11-04.26.05:347][267]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.11-04.26.05:347][267]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.11-04.26.05:350][267]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.11-04.26.05:357][267]LogAudioMixer: Display: Using Audio Hardware Device DELL U2722D (NVIDIA High Definition Audio)
+[2025.04.11-04.26.05:357][267]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.11-04.26.05:357][267]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.11-04.26.05:357][267]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.11-04.26.05:358][267]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=26
+[2025.04.11-04.26.05:358][267]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=26
+[2025.04.11-04.26.05:359][267]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=26
+[2025.04.11-04.26.05:359][267]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=26
+[2025.04.11-04.26.05:359][267]LogInit: FAudioDevice initialized with ID 26.
+[2025.04.11-04.26.05:359][267]LogAudio: Display: Audio Device (ID: 26) registered with world 'ThirdPersonMap'.
+[2025.04.11-04.26.05:359][267]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 26
+[2025.04.11-04.26.05:361][267]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.11-04.26.05:365][267]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.04.11-14.26.05
+[2025.04.11-04.26.05:366][267]LogWorld: Bringing up level for play took: 0.003922
+[2025.04.11-04.26.05:367][267]LogOnline: OSS: Created online subsystem instance for: :Context_49
+[2025.04.11-04.26.05:380][267]PIE: Server logged in
+[2025.04.11-04.26.05:381][267]PIE: Play in editor total start time 0.103 seconds.
+[2025.04.11-04.26.19:857][991]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.26.19:857][991]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.26.19:857][991]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.04.11-04.26.19:858][991]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.26.19:858][991]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap
+[2025.04.11-04.26.19:858][991]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.04.11-04.26.19:858][991]LogWorldMetrics: [UWorldMetricsSubsystem::Deinitialize]
+[2025.04.11-04.26.19:858][991]LogWorldMetrics: [UWorldMetricsSubsystem::Clear]
+[2025.04.11-04.26.19:861][991]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.11-04.26.19:871][991]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.26.19:882][991]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.26.19:882][991]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 26
+[2025.04.11-04.26.19:882][991]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=26
+[2025.04.11-04.26.19:884][991]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=26
+[2025.04.11-04.26.19:889][991]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2025.04.11-04.26.19:949][992]LogPlayLevel: Display: Destroying online subsystem :Context_49
+[2025.04.11-04.26.40:128][277]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.11-04.26.40:137][277]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.11-04.26.40:137][277]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.04.11-04.26.40:139][277]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 1.700 ms (total: 42.683 ms)
+[2025.04.11-04.26.40:141][277]LogPlayLevel: [PlayLevel] Compiling ABP_QuinnCustom before play...
+[2025.04.11-04.26.40:141][277]LogPlayLevel: [PlayLevel]   Compiling BP_ThirdPersonCharacter as a dependent...
+[2025.04.11-04.26.40:222][277]LogUObjectHash: Compacting FUObjectHashTables data took   0.89ms
+[2025.04.11-04.26.40:225][277]LogPlayLevel: PlayLevel: Blueprint regeneration took 86 ms (2 blueprints)
+[2025.04.11-04.26.40:225][277]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.26.40:229][277]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002900s)
+[2025.04.11-04.26.40:229][277]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.002929s)
+[2025.04.11-04.26.40:238][277]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2025.04.11-04.26.40:239][277]LogWorldMetrics: [UWorldMetricsSubsystem::Initialize]
+[2025.04.11-04.26.40:239][277]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.11-04.26.40:239][277]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.11-04.26.40:239][277]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.11-04.26.40:239][277]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.11-04.26.40:240][277]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new container.
+[2025.04.11-04.26.40:240][277]LogWorldPartition: Display: WorldPartition initialize took 1.226 ms (total: 2.85 sec)
+[2025.04.11-04.26.40:240][277]LogPlayLevel: PIE: World Init took: (0.002291s)
+[2025.04.11-04.26.40:252][277]LogAudio: Display: Creating Audio Device:                 Id: 27, Scope: Unique, Realtime: True
+[2025.04.11-04.26.40:252][277]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.11-04.26.40:252][277]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.11-04.26.40:252][277]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.11-04.26.40:252][277]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.11-04.26.40:252][277]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.11-04.26.40:252][277]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.11-04.26.40:252][277]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.11-04.26.40:252][277]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.11-04.26.40:252][277]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.11-04.26.40:252][277]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.11-04.26.40:252][277]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.11-04.26.40:254][277]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.11-04.26.40:261][277]LogAudioMixer: Display: Using Audio Hardware Device DELL U2722D (NVIDIA High Definition Audio)
+[2025.04.11-04.26.40:262][277]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.11-04.26.40:262][277]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.11-04.26.40:262][277]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.11-04.26.40:262][277]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=27
+[2025.04.11-04.26.40:262][277]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=27
+[2025.04.11-04.26.40:264][277]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=27
+[2025.04.11-04.26.40:264][277]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=27
+[2025.04.11-04.26.40:264][277]LogInit: FAudioDevice initialized with ID 27.
+[2025.04.11-04.26.40:264][277]LogAudio: Display: Audio Device (ID: 27) registered with world 'ThirdPersonMap'.
+[2025.04.11-04.26.40:264][277]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 27
+[2025.04.11-04.26.40:302][277]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.26.40:302][277]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.11-04.26.40:305][277]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.04.11-14.26.40
+[2025.04.11-04.26.40:306][277]LogWorld: Bringing up level for play took: 0.003827
+[2025.04.11-04.26.40:308][277]LogOnline: OSS: Created online subsystem instance for: :Context_50
+[2025.04.11-04.26.40:322][277]PIE: Server logged in
+[2025.04.11-04.26.40:322][277]PIE: Play in editor total start time 0.19 seconds.
+[2025.04.11-04.27.03:337][315]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.27.03:337][315]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.27.03:338][315]LogSlate: Window 'Assignment_2144GFS Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2025.04.11-04.27.03:342][315]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.04.11-04.27.03:342][315]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.27.03:342][315]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap
+[2025.04.11-04.27.03:343][315]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.04.11-04.27.03:343][315]LogWorldMetrics: [UWorldMetricsSubsystem::Deinitialize]
+[2025.04.11-04.27.03:343][315]LogWorldMetrics: [UWorldMetricsSubsystem::Clear]
+[2025.04.11-04.27.03:345][315]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.11-04.27.03:355][315]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.27.03:369][315]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 27
+[2025.04.11-04.27.03:369][315]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=27
+[2025.04.11-04.27.03:371][315]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=27
+[2025.04.11-04.27.03:377][315]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2025.04.11-04.27.03:424][316]LogPlayLevel: Display: Destroying online subsystem :Context_50
+[2025.04.11-04.28.31:190][318]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.11-04.28.31:199][318]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.11-04.28.31:199][318]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.04.11-04.28.31:200][318]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 1.728 ms (total: 44.412 ms)
+[2025.04.11-04.28.31:203][318]LogPlayLevel: [PlayLevel] Compiling ABP_QuinnCustom before play...
+[2025.04.11-04.28.31:205][318]LogPlayLevel: [PlayLevel]   Compiling BP_ThirdPersonCharacter as a dependent...
+[2025.04.11-04.28.31:293][318]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2025.04.11-04.28.31:296][318]LogPlayLevel: PlayLevel: Blueprint regeneration took 94 ms (2 blueprints)
+[2025.04.11-04.28.31:296][318]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.28.31:298][318]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002775s)
+[2025.04.11-04.28.31:298][318]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.002806s)
+[2025.04.11-04.28.31:307][318]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2025.04.11-04.28.31:308][318]LogWorldMetrics: [UWorldMetricsSubsystem::Initialize]
+[2025.04.11-04.28.31:309][318]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.11-04.28.31:309][318]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.11-04.28.31:309][318]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.11-04.28.31:309][318]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.11-04.28.31:310][318]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new container.
+[2025.04.11-04.28.31:310][318]LogWorldPartition: Display: WorldPartition initialize took 1.145 ms (total: 2.85 sec)
+[2025.04.11-04.28.31:310][318]LogPlayLevel: PIE: World Init took: (0.002163s)
+[2025.04.11-04.28.31:321][318]LogAudio: Display: Creating Audio Device:                 Id: 28, Scope: Unique, Realtime: True
+[2025.04.11-04.28.31:321][318]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.11-04.28.31:321][318]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.11-04.28.31:321][318]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.11-04.28.31:321][318]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.11-04.28.31:321][318]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.11-04.28.31:321][318]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.11-04.28.31:321][318]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.11-04.28.31:321][318]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.11-04.28.31:321][318]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.11-04.28.31:321][318]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.11-04.28.31:321][318]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.11-04.28.31:323][318]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.11-04.28.31:329][318]LogAudioMixer: Display: Using Audio Hardware Device DELL U2722D (NVIDIA High Definition Audio)
+[2025.04.11-04.28.31:330][318]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.11-04.28.31:330][318]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.11-04.28.31:330][318]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.11-04.28.31:330][318]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=28
+[2025.04.11-04.28.31:331][318]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=28
+[2025.04.11-04.28.31:332][318]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=28
+[2025.04.11-04.28.31:332][318]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=28
+[2025.04.11-04.28.31:332][318]LogInit: FAudioDevice initialized with ID 28.
+[2025.04.11-04.28.31:332][318]LogAudio: Display: Audio Device (ID: 28) registered with world 'ThirdPersonMap'.
+[2025.04.11-04.28.31:332][318]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 28
+[2025.04.11-04.28.31:374][318]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.28.31:375][318]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.11-04.28.31:378][318]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.04.11-14.28.31
+[2025.04.11-04.28.31:378][318]LogWorld: Bringing up level for play took: 0.004123
+[2025.04.11-04.28.31:381][318]LogOnline: OSS: Created online subsystem instance for: :Context_51
+[2025.04.11-04.28.31:396][318]PIE: Server logged in
+[2025.04.11-04.28.31:396][318]PIE: Play in editor total start time 0.201 seconds.
+[2025.04.11-04.28.56:087][317]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.28.56:087][317]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.28.56:088][317]LogSlate: Window 'Assignment_2144GFS Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2025.04.11-04.28.56:093][317]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.04.11-04.28.56:093][317]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.28.56:093][317]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap
+[2025.04.11-04.28.56:093][317]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.04.11-04.28.56:094][317]LogWorldMetrics: [UWorldMetricsSubsystem::Deinitialize]
+[2025.04.11-04.28.56:094][317]LogWorldMetrics: [UWorldMetricsSubsystem::Clear]
+[2025.04.11-04.28.56:096][317]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.11-04.28.56:107][317]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.28.56:119][317]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 28
+[2025.04.11-04.28.56:119][317]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=28
+[2025.04.11-04.28.56:121][317]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=28
+[2025.04.11-04.28.56:127][317]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2025.04.11-04.28.56:176][318]LogPlayLevel: Display: Destroying online subsystem :Context_51
+[2025.04.11-04.29.05:271][306]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.04.11-04.29.05:280][306]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.11-04.29.05:280][306]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.04.11-04.29.05:282][306]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 1.688 ms (total: 46.100 ms)
+[2025.04.11-04.29.05:284][306]LogPlayLevel: [PlayLevel] Compiling ABP_QuinnCustom before play...
+[2025.04.11-04.29.05:284][306]LogPlayLevel: [PlayLevel]   Compiling BP_ThirdPersonCharacter as a dependent...
+[2025.04.11-04.29.05:366][306]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2025.04.11-04.29.05:371][306]LogPlayLevel: PlayLevel: Blueprint regeneration took 87 ms (2 blueprints)
+[2025.04.11-04.29.05:371][306]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.29.05:374][306]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002735s)
+[2025.04.11-04.29.05:374][306]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.002764s)
+[2025.04.11-04.29.05:383][306]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2025.04.11-04.29.05:384][306]LogWorldMetrics: [UWorldMetricsSubsystem::Initialize]
+[2025.04.11-04.29.05:385][306]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.11-04.29.05:385][306]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.11-04.29.05:385][306]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.11-04.29.05:385][306]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.11-04.29.05:386][306]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new container.
+[2025.04.11-04.29.05:386][306]LogWorldPartition: Display: WorldPartition initialize took 1.160 ms (total: 2.85 sec)
+[2025.04.11-04.29.05:386][306]LogPlayLevel: PIE: World Init took: (0.002243s)
+[2025.04.11-04.29.05:397][306]LogAudio: Display: Creating Audio Device:                 Id: 29, Scope: Unique, Realtime: True
+[2025.04.11-04.29.05:397][306]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.11-04.29.05:397][306]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.11-04.29.05:397][306]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.11-04.29.05:397][306]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.11-04.29.05:397][306]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.11-04.29.05:397][306]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.11-04.29.05:397][306]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.11-04.29.05:397][306]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.11-04.29.05:397][306]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.11-04.29.05:397][306]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.11-04.29.05:397][306]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.11-04.29.05:399][306]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.11-04.29.05:406][306]LogAudioMixer: Display: Using Audio Hardware Device DELL U2722D (NVIDIA High Definition Audio)
+[2025.04.11-04.29.05:406][306]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.11-04.29.05:406][306]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.11-04.29.05:406][306]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.11-04.29.05:406][306]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=29
+[2025.04.11-04.29.05:406][306]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=29
+[2025.04.11-04.29.05:408][306]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=29
+[2025.04.11-04.29.05:408][306]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=29
+[2025.04.11-04.29.05:408][306]LogInit: FAudioDevice initialized with ID 29.
+[2025.04.11-04.29.05:408][306]LogAudio: Display: Audio Device (ID: 29) registered with world 'ThirdPersonMap'.
+[2025.04.11-04.29.05:409][306]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 29
+[2025.04.11-04.29.05:454][306]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.29.05:454][306]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.11-04.29.05:457][306]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.04.11-14.29.05
+[2025.04.11-04.29.05:458][306]LogWorld: Bringing up level for play took: 0.004051
+[2025.04.11-04.29.05:460][306]LogOnline: OSS: Created online subsystem instance for: :Context_52
+[2025.04.11-04.29.05:473][306]PIE: Server logged in
+[2025.04.11-04.29.05:474][306]PIE: Play in editor total start time 0.199 seconds.
+[2025.04.11-04.29.27:367][ 50]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.29.27:367][ 50]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.29.27:367][ 50]LogSlate: Window 'Assignment_2144GFS Preview [NetMode: Standalone 0]  (64-bit/PC D3D SM6)' being destroyed
+[2025.04.11-04.29.27:373][ 50]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.04.11-04.29.27:373][ 50]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.29.27:373][ 50]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap
+[2025.04.11-04.29.27:373][ 50]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.04.11-04.29.27:373][ 50]LogWorldMetrics: [UWorldMetricsSubsystem::Deinitialize]
+[2025.04.11-04.29.27:373][ 50]LogWorldMetrics: [UWorldMetricsSubsystem::Clear]
+[2025.04.11-04.29.27:376][ 50]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.11-04.29.27:387][ 50]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.29.27:399][ 50]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 29
+[2025.04.11-04.29.27:399][ 50]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=29
+[2025.04.11-04.29.27:401][ 50]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=29
+[2025.04.11-04.29.27:407][ 50]LogUObjectHash: Compacting FUObjectHashTables data took   1.03ms
+[2025.04.11-04.29.27:456][ 51]LogPlayLevel: Display: Destroying online subsystem :Context_52
+[2025.04.11-04.29.33:112][590]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.11-04.29.33:112][590]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.04.11-04.29.33:114][590]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 1.770 ms (total: 47.871 ms)
+[2025.04.11-04.29.33:114][590]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.11-04.29.33:150][590]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.29.33:153][590]LogPlayLevel: PIE: StaticDuplicateObject took: (0.003022s)
+[2025.04.11-04.29.33:153][590]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.003059s)
+[2025.04.11-04.29.33:163][590]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2025.04.11-04.29.33:166][590]LogWorldMetrics: [UWorldMetricsSubsystem::Initialize]
+[2025.04.11-04.29.33:167][590]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.11-04.29.33:167][590]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.11-04.29.33:167][590]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.11-04.29.33:167][590]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.11-04.29.33:167][590]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new container.
+[2025.04.11-04.29.33:167][590]LogWorldPartition: Display: WorldPartition initialize took 1.175 ms (total: 2.85 sec)
+[2025.04.11-04.29.33:167][590]LogPlayLevel: PIE: World Init took: (0.002045s)
+[2025.04.11-04.29.33:179][590]LogAudio: Display: Creating Audio Device:                 Id: 30, Scope: Unique, Realtime: True
+[2025.04.11-04.29.33:179][590]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.11-04.29.33:179][590]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.11-04.29.33:179][590]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.11-04.29.33:179][590]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.11-04.29.33:179][590]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.11-04.29.33:179][590]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.11-04.29.33:179][590]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.11-04.29.33:179][590]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.11-04.29.33:179][590]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.11-04.29.33:179][590]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.11-04.29.33:179][590]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.11-04.29.33:181][590]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.11-04.29.33:187][590]LogAudioMixer: Display: Using Audio Hardware Device DELL U2722D (NVIDIA High Definition Audio)
+[2025.04.11-04.29.33:187][590]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.11-04.29.33:187][590]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.11-04.29.33:188][590]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.11-04.29.33:188][590]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=30
+[2025.04.11-04.29.33:188][590]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=30
+[2025.04.11-04.29.33:191][590]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=30
+[2025.04.11-04.29.33:191][590]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=30
+[2025.04.11-04.29.33:191][590]LogInit: FAudioDevice initialized with ID 30.
+[2025.04.11-04.29.33:191][590]LogAudio: Display: Audio Device (ID: 30) registered with world 'ThirdPersonMap'.
+[2025.04.11-04.29.33:191][590]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 30
+[2025.04.11-04.29.33:193][590]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.11-04.29.33:197][590]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.04.11-14.29.33
+[2025.04.11-04.29.33:198][590]LogWorld: Bringing up level for play took: 0.003920
+[2025.04.11-04.29.33:199][590]LogOnline: OSS: Created online subsystem instance for: :Context_53
+[2025.04.11-04.29.33:211][590]PIE: Server logged in
+[2025.04.11-04.29.33:211][590]PIE: Play in editor total start time 0.102 seconds.
+[2025.04.11-04.30.14:361][511]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.30.14:361][511]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.30.14:361][511]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.04.11-04.30.14:361][511]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.30.14:361][511]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap
+[2025.04.11-04.30.14:361][511]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.04.11-04.30.14:361][511]LogWorldMetrics: [UWorldMetricsSubsystem::Deinitialize]
+[2025.04.11-04.30.14:361][511]LogWorldMetrics: [UWorldMetricsSubsystem::Clear]
+[2025.04.11-04.30.14:364][511]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.11-04.30.14:375][511]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.30.14:390][511]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.11-04.30.14:390][511]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 30
+[2025.04.11-04.30.14:390][511]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=30
+[2025.04.11-04.30.14:392][511]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=30
+[2025.04.11-04.30.14:396][511]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.30.14:398][511]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2025.04.11-04.30.14:467][512]LogPlayLevel: Display: Destroying online subsystem :Context_53
+[2025.04.11-04.30.50:123][629]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5241.842773
+[2025.04.11-04.30.50:414][664]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.04.11-04.30.50:414][665]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5242.125977, Update Interval: 328.933380
+[2025.04.11-04.30.54:523][144]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2025.04.11-04.30.57:080][394]LogContentBundle: [ThirdPersonMap(Standalone)] Generating Streaming for 0 Content Bundles.
+[2025.04.11-04.30.57:080][394]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' started...
+[2025.04.11-04.30.57:082][394]LogWorldPartition: Display: GenerateStreaming for 'ThirdPersonMap' took 1.717 ms (total: 49.589 ms)
+[2025.04.11-04.30.57:082][394]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.04.11-04.30.57:125][394]LogPlayLevel: Creating play world package: /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.30.57:125][394]LogPlayLevel: PIE: StaticDuplicateObject took: (0.002915s)
+[2025.04.11-04.30.57:125][394]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPerson/Maps/ThirdPersonMap.ThirdPersonMap to /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap (0.002944s)
+[2025.04.11-04.30.57:139][394]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2025.04.11-04.30.57:142][394]LogWorldMetrics: [UWorldMetricsSubsystem::Initialize]
+[2025.04.11-04.30.57:143][394]LogWorldPartition: ULevel::OnLevelLoaded(ThirdPersonMap)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.04.11-04.30.57:143][394]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.04.11-04.30.57:143][394]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.04.11-04.30.57:143][394]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.04.11-04.30.57:144][394]LogContentBundle: [ThirdPersonMap(Standalone)] Creating new container.
+[2025.04.11-04.30.57:144][394]LogWorldPartition: Display: WorldPartition initialize took 1.277 ms (total: 2.85 sec)
+[2025.04.11-04.30.57:144][394]LogPlayLevel: PIE: World Init took: (0.002333s)
+[2025.04.11-04.30.57:154][394]LogAudio: Display: Creating Audio Device:                 Id: 31, Scope: Unique, Realtime: True
+[2025.04.11-04.30.57:154][394]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.04.11-04.30.57:154][394]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.04.11-04.30.57:154][394]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.04.11-04.30.57:154][394]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.04.11-04.30.57:154][394]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.04.11-04.30.57:154][394]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.04.11-04.30.57:154][394]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.04.11-04.30.57:154][394]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.04.11-04.30.57:154][394]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.04.11-04.30.57:154][394]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.04.11-04.30.57:154][394]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.04.11-04.30.57:157][394]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.04.11-04.30.57:163][394]LogAudioMixer: Display: Using Audio Hardware Device DELL U2722D (NVIDIA High Definition Audio)
+[2025.04.11-04.30.57:164][394]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.04.11-04.30.57:164][394]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.04.11-04.30.57:164][394]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.04.11-04.30.57:164][394]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=31
+[2025.04.11-04.30.57:164][394]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=31
+[2025.04.11-04.30.57:166][394]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=31
+[2025.04.11-04.30.57:166][394]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=31
+[2025.04.11-04.30.57:166][394]LogInit: FAudioDevice initialized with ID 31.
+[2025.04.11-04.30.57:166][394]LogAudio: Display: Audio Device (ID: 31) registered with world 'ThirdPersonMap'.
+[2025.04.11-04.30.57:166][394]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 31
+[2025.04.11-04.30.57:168][394]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.04.11-04.30.57:172][394]LogWorld: Bringing World /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap up for play (max tick rate 0) at 2025.04.11-14.30.57
+[2025.04.11-04.30.57:173][394]LogWorld: Bringing up level for play took: 0.003822
+[2025.04.11-04.30.57:174][394]LogOnline: OSS: Created online subsystem instance for: :Context_54
+[2025.04.11-04.30.57:186][394]PIE: Server logged in
+[2025.04.11-04.30.57:187][394]PIE: Play in editor total start time 0.111 seconds.
+[2025.04.11-04.31.18:848][979]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.31.18:848][979]LogWorld: BeginTearingDown for /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap
+[2025.04.11-04.31.18:848][979]LogWorld: UWorld::CleanupWorld for ThirdPersonMap, bSessionEnded=true, bCleanupResources=true
+[2025.04.11-04.31.18:848][979]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.31.18:848][979]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Maps/UEDPIE_0_ThirdPersonMap.ThirdPersonMap
+[2025.04.11-04.31.18:848][979]LogContentBundle: [ThirdPersonMap(Standalone)] Deleting container.
+[2025.04.11-04.31.18:848][979]LogWorldMetrics: [UWorldMetricsSubsystem::Deinitialize]
+[2025.04.11-04.31.18:848][979]LogWorldMetrics: [UWorldMetricsSubsystem::Clear]
+[2025.04.11-04.31.18:852][979]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.04.11-04.31.18:862][979]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.04.11-04.31.18:872][979]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.04.11-04.31.18:873][979]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 31
+[2025.04.11-04.31.18:873][979]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=31
+[2025.04.11-04.31.18:874][979]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=31
+[2025.04.11-04.31.18:879][979]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.04.11-04.31.18:881][979]LogUObjectHash: Compacting FUObjectHashTables data took   0.91ms
+[2025.04.11-04.31.18:948][980]LogPlayLevel: Display: Destroying online subsystem :Context_54
