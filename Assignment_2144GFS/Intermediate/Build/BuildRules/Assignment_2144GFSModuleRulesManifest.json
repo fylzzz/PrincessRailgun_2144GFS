@@ -1,0 +1,10 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\User\\Desktop\\2144GFS_AssignmentProject\\Assignment_2144GFS\\Intermediate\\Source\\Assignment_2144GFS.Build.cs",
+		"C:\\Users\\User\\Desktop\\2144GFS_AssignmentProject\\Assignment_2144GFS\\Intermediate\\Source\\Assignment_2144GFS.Target.cs",
+		"C:\\Users\\User\\Desktop\\2144GFS_AssignmentProject\\Assignment_2144GFS\\Intermediate\\Source\\Assignment_2144GFSClient.Target.cs",
+		"C:\\Users\\User\\Desktop\\2144GFS_AssignmentProject\\Assignment_2144GFS\\Intermediate\\Source\\Assignment_2144GFSEditor.Target.cs",
+		"C:\\Users\\User\\Desktop\\2144GFS_AssignmentProject\\Assignment_2144GFS\\Intermediate\\Source\\Assignment_2144GFSServer.Target.cs"
+	],
+	"EngineVersion": "5.4.4"
+}
