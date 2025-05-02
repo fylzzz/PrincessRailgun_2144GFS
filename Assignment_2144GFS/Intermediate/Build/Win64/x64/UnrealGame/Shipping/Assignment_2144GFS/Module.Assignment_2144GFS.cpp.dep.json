@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\user\\desktop\\2144gfs_assignmentproject\\assignment_2144gfs\\intermediate\\build\\win64\\x64\\unrealgame\\shipping\\assignment_2144gfs\\module.assignment_2144gfs.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\user\\desktop\\2144gfs_assignmentproject\\assignment_2144gfs\\intermediate\\build\\win64\\x64\\assignment_2144gfs\\shipping\\core\\sharedpch.core.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\user\\desktop\\2144gfs_assignmentproject\\assignment_2144gfs\\intermediate\\build\\win64\\x64\\unrealgame\\shipping\\assignment_2144gfs\\definitions.assignment_2144gfs.h",
+            "c:\\users\\user\\desktop\\2144gfs_assignmentproject\\assignment_2144gfs\\intermediate\\source\\assignment_2144gfs.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

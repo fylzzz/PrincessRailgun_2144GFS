@@ -1,0 +1,16 @@
+Assignment_2144GFS/Binaries/Win64/Assignment_2144GFS-Win64-Shipping.exe	2025-05-02T06:24:34.671Z
+Assignment_2144GFS/Binaries/Win64/D3D12/D3D12Core.dll	2024-09-05T00:44:50.391Z
+Assignment_2144GFS/Binaries/Win64/D3D12/d3d12SDKLayers.dll	2024-09-05T00:44:50.398Z
+Assignment_2144GFS/Binaries/Win64/tbb.dll	2024-09-05T00:44:47.873Z
+Assignment_2144GFS/Binaries/Win64/tbbmalloc.dll	2024-09-05T00:44:47.873Z
+Engine/Extras/Redist/en-us/UEPrereqSetup_x64.exe	2024-09-05T00:48:37.292Z
+Engine/Binaries/ThirdParty/DbgHelp/dbghelp.dll	2024-09-05T00:44:13.377Z
+Engine/Binaries/ThirdParty/MsQuic/v220/win64/msquic.dll	2024-09-05T00:44:48.150Z
+Engine/Binaries/ThirdParty/NVIDIA/NVaftermath/Win64/GFSDK_Aftermath_Lib.x64.dll	2024-09-05T00:44:48.348Z
+Engine/Binaries/ThirdParty/Ogg/Win64/VS2015/libogg_64.dll	2024-09-05T00:44:48.359Z
+Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbis_64.dll	2024-09-05T00:44:49.861Z
+Engine/Binaries/ThirdParty/Vorbis/Win64/VS2015/libvorbisfile_64.dll	2024-09-05T00:44:49.861Z
+Engine/Binaries/ThirdParty/Windows/XAudio2_9/x64/xaudio2_9redist.dll	2024-09-05T00:44:50.404Z
+Engine/Content/Renderer/TessellationTable.bin	2024-07-31T23:47:59.539Z
+Engine/Content/Slate/Cursor/invisible.cur	2024-07-31T23:47:59.591Z
+Assignment_2144GFS.exe	2025-05-02T06:37:21.148Z
