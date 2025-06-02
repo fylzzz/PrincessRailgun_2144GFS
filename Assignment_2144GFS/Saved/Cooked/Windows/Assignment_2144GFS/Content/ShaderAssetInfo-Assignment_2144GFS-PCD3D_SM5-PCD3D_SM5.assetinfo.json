@@ -167,7 +167,7 @@
 		{
 			"ShaderMapHash": "FC92DA5CC2AB6C80615370E473B9FE300D15AB59",
 			"Assets": [
-				"/Game/Material"
+				"/Game/Meshes/Material"
 			]
 		},
 		{
@@ -198,6 +198,12 @@
 			"ShaderMapHash": "7754556757CDE3B6339979C9B23F6026BB72D09E",
 			"Assets": [
 				"/Interchange/gltf/MaterialInstances/MI_SpecularGlossiness_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "2E901E68416A2995C4FB90850AFFCF5F8538E44F",
+			"Assets": [
+				"/Game/ThirdPerson/Blueprints/M_characterTexture"
 			]
 		},
 		{
@@ -274,6 +280,12 @@
 			]
 		},
 		{
+			"ShaderMapHash": "ED15D49E94F7F744EFD18E332E67B14CB146268D",
+			"Assets": [
+				"/Game/targetMaterial"
+			]
+		},
+		{
 			"ShaderMapHash": "48E411A029002702A99DD48BDE1990F4008CBB51",
 			"Assets": [
 				"/Engine/EngineMaterials/GizmoMaterial"
@@ -307,6 +319,12 @@
 			"ShaderMapHash": "28C719B46BFB8BD1B882064753FA97316FE4E1AE",
 			"Assets": [
 				"/Engine/EngineMaterials/PPM_DefaultCalibrationColor"
+			]
+		},
+		{
+			"ShaderMapHash": "2ADC17B7185AA47DD7D9B8A3ADAB5BF456D9E4C5",
+			"Assets": [
+				"/Game/enemyMaterial"
 			]
 		},
 		{
@@ -346,6 +364,12 @@
 			]
 		},
 		{
+			"ShaderMapHash": "C94329D096948F3C385F9FFD9CFF914F272EC0F0",
+			"Assets": [
+				"/Game/StarterContent/Materials/M_AssetPlatform"
+			]
+		},
+		{
 			"ShaderMapHash": "4313D6D11F64CF5397C1767753CD106543695085",
 			"Assets": [
 				"/Engine/EngineSky/VolumetricClouds/m_SimpleVolumetricCloud"
@@ -355,12 +379,6 @@
 			"ShaderMapHash": "9306EDD589EEC5368DA90BFC34E89575A1CD9E2B",
 			"Assets": [
 				"/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale"
-			]
-		},
-		{
-			"ShaderMapHash": "B5648ED7F0457BECDFFE1EE009A8884E7C3218CE",
-			"Assets": [
-				"/Game/ThirdPerson/Blueprints/MI_n64_Playergoat"
 			]
 		},
 		{
@@ -421,6 +439,12 @@
 			"ShaderMapHash": "E675B8F13993B174DE79BEC189F474D2D9CFBDC3",
 			"Assets": [
 				"/Interchange/gltf/M_SpecularGlossiness"
+			]
+		},
+		{
+			"ShaderMapHash": "C9B2F3F3F020FA8CA4FE95EEFECDC72BE38BEC7F",
+			"Assets": [
+				"/Game/Meshes/railgun_texture"
 			]
 		},
 		{

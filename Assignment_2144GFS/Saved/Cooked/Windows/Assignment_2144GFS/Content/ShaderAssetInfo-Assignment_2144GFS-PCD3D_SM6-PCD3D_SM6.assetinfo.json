@@ -20,12 +20,6 @@
 			]
 		},
 		{
-			"ShaderMapHash": "171606064EA4501A5D0F37D0F682F17E731AF1AD",
-			"Assets": [
-				"/Game/ThirdPerson/Blueprints/MI_n64_Playergoat"
-			]
-		},
-		{
 			"ShaderMapHash": "78F47407D9D24E2E6607843C2B0242B68931B4B4",
 			"Assets": [
 				"/Engine/EngineMaterials/GizmoMaterial"
@@ -195,6 +189,12 @@
 			]
 		},
 		{
+			"ShaderMapHash": "F95F2066458F8A3A964A58D84B62582949DFA355",
+			"Assets": [
+				"/Game/Meshes/railgun_texture"
+			]
+		},
+		{
 			"ShaderMapHash": "755E51666C51C4FE87A0D98420C0465DB18A37BE",
 			"Assets": [
 				"/Engine/EngineDebugMaterials/M_SimpleUnlitTranslucent"
@@ -216,6 +216,12 @@
 			"ShaderMapHash": "4B6AC6774188AF9D048FD3C6E4FFAD0B84D8B236",
 			"Assets": [
 				"/Interchange/gltf/MaterialInstances/MI_Default_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "2FBBD87A0D43C85F62C8F9E5C61BA09CD63012F4",
+			"Assets": [
+				"/Game/StarterContent/Materials/M_AssetPlatform"
 			]
 		},
 		{
@@ -245,7 +251,13 @@
 		{
 			"ShaderMapHash": "563585875C6ECA70B8E3F024D9531B67ACD0F5AE",
 			"Assets": [
-				"/Game/Material"
+				"/Game/Meshes/Material"
+			]
+		},
+		{
+			"ShaderMapHash": "1B88AF8AFAC4DBF8E1AC87B75DEDAD0B4E6AE9E7",
+			"Assets": [
+				"/Game/ThirdPerson/Blueprints/M_characterTexture"
 			]
 		},
 		{
@@ -288,6 +300,18 @@
 			"ShaderMapHash": "416D5198DF2B93DFE1644BC32273E1CF21A9DD50",
 			"Assets": [
 				"/Interchange/gltf/MaterialInstances/MI_Sheen_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "7207359E0373DEAAB0BA20A252C030EAFBB009F0",
+			"Assets": [
+				"/Game/targetMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "44D771A101DEB732F10F73AF735B670C0B4E0E35",
+			"Assets": [
+				"/Game/enemyMaterial"
 			]
 		},
 		{
